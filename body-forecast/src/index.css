@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-ink-950 text-ink-100 font-sans;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-ink-800 bg-ink-900/70 backdrop-blur;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-ink-700 bg-ink-800/60 px-3 py-2 text-sm
+      text-ink-100 placeholder:text-ink-500 outline-none transition
+      focus:border-accent focus:ring-1 focus:ring-accent;
+  }
+
+  .label {
+    @apply mb-1 block text-xs font-medium text-ink-400;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2
+      text-sm font-semibold text-ink-950 transition hover:bg-accent-soft
+      disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-ink-700
+      bg-transparent px-4 py-2 text-sm font-medium text-ink-200 transition
+      hover:border-ink-500 hover:text-ink-50;
+  }
+}
+
+/* Recharts-Tooltips an das dunkle Theme angleichen */
+.recharts-default-tooltip {
+  border-radius: 0.75rem !important;
+}

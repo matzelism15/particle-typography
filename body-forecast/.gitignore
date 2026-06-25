@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+*.tsbuildinfo
+# tsc -b emittiert diese aus vite.config.ts – nicht versionieren
+vite.config.js
+vite.config.d.ts
